@@ -25,9 +25,14 @@ EPOCH = date(2026, 1, 1)  # must match EPOCH_UTC in app.js
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def build_rotation(data):
-    """Round-robin across sections, same as buildRotation() in app.js."""
-    buckets = [[d for d in data["divrei"] if d["section"] == s["id"]] for s in data["sections"]]
+def build_rotation(data, long=False):
+    """Round-robin across sections, same as buildRotation() in app.js.
+    long=False: the short daily pick; long=True: the long-form "Go deeper" pick."""
+    buckets = [
+        [d for d in data["divrei"] if d["section"] == s["id"]]
+        for s in data["sections"]
+        if bool(s.get("long")) == long
+    ]
     out = []
     for i in range(max(len(b) for b in buckets)):
         for b in buckets:
@@ -36,12 +41,14 @@ def build_rotation(data):
     return out
 
 
-def todays_dvar(data, today):
-    rotation = build_rotation(data)
+def todays_dvar(data, today, long=False):
+    rotation = build_rotation(data, long)
+    if not rotation:
+        return None
     return rotation[(today - EPOCH).days % len(rotation)]
 
 
-def build_email(dvar, section, site_url, today):
+def build_email(dvar, section, site_url, today, deep=None):
     url = site_url.rstrip("/") + "/#/"
     nice_date = today.strftime("%A, %B %-d")
     subject = f"📜 Today's Torah: {dvar['title']}"
@@ -53,8 +60,21 @@ def build_email(dvar, section, site_url, today):
         f"{dvar['title']}\n\n{teaser}\n\n"
         f"Continue learning: {url}\n"
     )
+    deep_html = ""
+    if deep:
+        deep_url = site_url.rstrip("/") + "/#/dvar/" + deep["id"]
+        text += f"\nWant to go deeper? {deep['title']} ({deep['minutes']} min): {deep_url}\n"
 
     e = html.escape
+    if deep:
+        deep_html = f"""
+    <div style="background:#e8edf9;border-radius:14px;padding:18px 24px;margin-top:16px;">
+      <p style="font-family:Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#1e3a8a;margin:0 0 4px;font-weight:bold;">
+        Go deeper today · {deep['minutes']} min
+      </p>
+      <a href="{e(deep_url)}" style="font-size:19px;color:#1f2a37;text-decoration:none;font-weight:bold;">{e(deep['title'])} →</a>
+      <p style="font-size:15px;line-height:1.5;color:#5b6573;margin:6px 0 0;">{e(deep.get('theme', ''))}</p>
+    </div>"""
     html_body = f"""\
 <!DOCTYPE html>
 <html><body style="margin:0;background:#faf7f2;font-family:Georgia,serif;color:#1f2a37;">
@@ -71,7 +91,7 @@ def build_email(dvar, section, site_url, today):
       <a href="{e(url)}" style="display:inline-block;background:#1e3a8a;color:#ffffff;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:12px 22px;border-radius:999px;">
         Continue learning →
       </a>
-    </div>
+    </div>{deep_html}
     <p style="font-family:Arial,sans-serif;font-size:12px;color:#8a919c;margin:18px 0 0;text-align:center;">
       A few minutes a day adds up. "It is not your responsibility to finish the work, but you are not free to stop doing it."
     </p>
@@ -88,7 +108,8 @@ def main():
     section = next(s for s in data["sections"] if s["id"] == dvar["section"])
 
     site_url = os.environ.get("SITE_URL", "").strip() or "https://example.com/"
-    subject, text, html_body = build_email(dvar, section, site_url, today)
+    deep = todays_dvar(data, today, long=True)
+    subject, text, html_body = build_email(dvar, section, site_url, today, deep)
 
     sender = os.environ.get("GMAIL_ADDRESS", "").strip()
     recipient = os.environ.get("TO_EMAIL", "").strip() or sender

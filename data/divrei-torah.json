@@ -1,14 +1,84 @@
 {
   "sections": [
-    { "id": "practical", "name": "What's Practical", "hebrew": "הלכה למעשה", "icon": "✋", "description": "Everyday halacha you can put into practice today." },
-    { "id": "mussar", "name": "Mussar", "hebrew": "מוסר", "icon": "🪞", "description": "Working on yourself: character, growth and self-awareness." },
-    { "id": "chagim", "name": "Chagim", "hebrew": "חגים ומועדים", "icon": "🕎", "description": "Ideas and inspiration for the Yamim Tovim through the year." },
-    { "id": "parsha", "name": "Parsha", "hebrew": "פרשת השבוע", "icon": "📜", "description": "Insights on the weekly Torah portion." },
-    { "id": "emunah", "name": "Emunah & Bitachon", "hebrew": "אמונה ובטחון", "icon": "🌅", "description": "Faith and trust in Hashem in daily life." },
-    { "id": "tefillah", "name": "Tefillah", "hebrew": "תפילה", "icon": "🙏", "description": "Understanding and deepening our prayers." },
-    { "id": "bein-adam", "name": "Bein Adam L'Chaveiro", "hebrew": "בין אדם לחבירו", "icon": "🤝", "description": "How we treat the people around us." },
-    { "id": "shabbos", "name": "Shabbos", "hebrew": "שבת קודש", "icon": "🕯️", "description": "The beauty, meaning and halachos of Shabbos." },
-    { "id": "avos", "name": "Wisdom of Chazal", "hebrew": "פרקי אבות", "icon": "🌳", "description": "Timeless teachings from Pirkei Avos and the Sages." }
+    {
+      "id": "practical",
+      "name": "What's Practical",
+      "hebrew": "הלכה למעשה",
+      "icon": "✋",
+      "description": "Everyday halacha you can put into practice today."
+    },
+    {
+      "id": "mussar",
+      "name": "Mussar",
+      "hebrew": "מוסר",
+      "icon": "🪞",
+      "description": "Working on yourself: character, growth and self-awareness."
+    },
+    {
+      "id": "chagim",
+      "name": "Chagim",
+      "hebrew": "חגים ומועדים",
+      "icon": "🕎",
+      "description": "Ideas and inspiration for the Yamim Tovim through the year."
+    },
+    {
+      "id": "parsha",
+      "name": "Parsha",
+      "hebrew": "פרשת השבוע",
+      "icon": "📜",
+      "description": "Insights on the weekly Torah portion."
+    },
+    {
+      "id": "emunah",
+      "name": "Emunah & Bitachon",
+      "hebrew": "אמונה ובטחון",
+      "icon": "🌅",
+      "description": "Faith and trust in Hashem in daily life."
+    },
+    {
+      "id": "tefillah",
+      "name": "Tefillah",
+      "hebrew": "תפילה",
+      "icon": "🙏",
+      "description": "Understanding and deepening our prayers."
+    },
+    {
+      "id": "bein-adam",
+      "name": "Bein Adam L'Chaveiro",
+      "hebrew": "בין אדם לחבירו",
+      "icon": "🤝",
+      "description": "How we treat the people around us."
+    },
+    {
+      "id": "shabbos",
+      "name": "Shabbos",
+      "hebrew": "שבת קודש",
+      "icon": "🕯️",
+      "description": "The beauty, meaning and halachos of Shabbos."
+    },
+    {
+      "id": "avos",
+      "name": "Wisdom of Chazal",
+      "hebrew": "פרקי אבות",
+      "icon": "🌳",
+      "description": "Timeless teachings from Pirkei Avos and the Sages."
+    },
+    {
+      "id": "deep",
+      "name": "In-Depth",
+      "hebrew": "עיון",
+      "icon": "🔍",
+      "long": true,
+      "description": "Longer divrei Torah that weave several sources around one central theme."
+    },
+    {
+      "id": "perspective",
+      "name": "Life Perspectives",
+      "hebrew": "השקפת חיים",
+      "icon": "🧭",
+      "long": true,
+      "description": "Ideas and stories that can change the way you see your life."
+    }
   ],
   "divrei": [
     {
@@ -491,6 +561,442 @@
         "No one grows alone. A teacher to guide us and a friend to grow with are two of the greatest gifts a person can have."
       ],
       "takeaway": "Reach out today to someone you could learn with, even ten minutes a week, or thank your rav or a teacher who has guided you."
+    },
+    {
+      "id": "deep-single-step",
+      "section": "deep",
+      "title": "The Power of One Small Step",
+      "theme": "Greatness isn't built from rare dramatic moments. It's built from small acts, repeated faithfully, each one more powerful than it looks.",
+      "source": "Rambam, Hilchos Teshuvah 3:4; Rambam, Commentary on Avos 3:15; Avos d'Rabbi Nassan 6",
+      "minutes": 9,
+      "body": [
+        "Most of us wait for a big moment to change: a new year, an inspiring speech, a crisis. Until then, small steps feel pointless. What's one bracha said with kavanah, one kind word, or ten minutes of learning against the size of everything we want to become?",
+        "The Torah's answer, from three different angles, is that the small step is not a warm-up for the real thing. It is the real thing."
+      ],
+      "parts": [
+        {
+          "heading": "1. The scale is always balanced",
+          "source": "Rambam, Hilchos Teshuvah 3:4",
+          "paragraphs": [
+            "The Rambam gives us a remarkable instruction: a person should always see himself as if he were exactly half meritorious and half guilty, and should see the entire world the same way. If he does one mitzvah, he tips himself and the whole world to the side of merit and brings salvation to the world. If he does one aveirah, he tips himself and the world the other way.",
+            "The Rambam isn't describing an actual count. He's describing how we should see each moment. We tend to think our actions disappear into a huge pile, too small to matter. The Rambam says to picture the scale perfectly balanced, every time, because from Hashem's perspective, any single act might be the one that tips it.",
+            "With that picture in mind, there is no such thing as an insignificant mitzvah."
+          ]
+        },
+        {
+          "heading": "2. A thousand coins, one at a time",
+          "source": "Rambam, Commentary on the Mishnah, Avos 3:15",
+          "paragraphs": [
+            "The Mishnah says that 'everything is according to the majority of the deed.' The Rambam explains this with an example about tzedakah. Giving a thousand gold coins to one person at once is good, but giving one coin to a thousand people, or a thousand separate times, is better. Why? Because a single large act, no matter how generous, doesn't change who you are. Doing the act a thousand times trains the soul until generosity becomes part of your nature.",
+            "Our middos aren't changed by inspiration alone. They're changed by repetition. One big gesture makes a nice memory. A thousand small ones make a new person."
+          ]
+        },
+        {
+          "heading": "3. Water on stone",
+          "source": "Avos d'Rabbi Nassan, Chapter 6",
+          "story": true,
+          "paragraphs": [
+            "Rabbi Akiva was forty years old and had not yet learned Torah. One day, standing by a well, he noticed a stone with a hole carved right through it. He asked who had made the hole, and was told: 'It was the water, which falls on it every day, constantly.'",
+            "Rabbi Akiva reasoned: if something as soft as water can carve through something as hard as stone, then the words of Torah, which are as strong as iron, can certainly carve into my heart, which is only flesh and blood.",
+            "He went with his young son to a teacher, and together they began learning the aleph-beis. That beginner became the Rabbi Akiva whose teachings fill the Mishnah and Gemara, with thousands of students.",
+            "Notice what Rabbi Akiva saw. A single drop of water does nothing visible to a stone. Neither does a second, or a hundredth. The power is entirely in the consistency. And it was this, not genius or a dramatic event, that he trusted to change his life at forty."
+          ]
+        },
+        {
+          "heading": "Bringing it together",
+          "paragraphs": [
+            "The three sources build on each other. The Rambam in Hilchos Teshuvah tells us that every small act matters in itself. The Rambam on Avos tells us that small acts, repeated, change who we are. And Rabbi Akiva shows us that it's never too late to begin, and that the drops add up to something no single flood could do.",
+            "The yetzer hara has two favorite lines: 'It's too small to matter' and 'It's too late to start.' These three teachings answer both."
+          ]
+        }
+      ],
+      "takeaway": "Choose one small daily act, like a bracha said slowly, a short learning session or one kind message, and commit to it for the next 30 days. Don't make it bigger. Just make it every day."
+    },
+    {
+      "id": "deep-two-pockets",
+      "section": "deep",
+      "title": "Two Pockets: Greatness and Humility",
+      "theme": "Real humility isn't thinking you're small. It's holding two truths at once: you are infinitely important, and everything you have is a gift.",
+      "source": "Sanhedrin 37a; Bereishis 18:27; Chullin 89a; Sotah 5a; Bamidbar 12:3",
+      "minutes": 9,
+      "body": [
+        "Rabbi Simcha Bunim of Peshischa is said to have taught that every person should carry two notes, one in each pocket. On one is written: 'Bishvili nivra ha'olam,' the world was created for my sake. On the other: 'V'anochi afar va'efer,' I am but dust and ashes. The skill, he said, is knowing which pocket to reach into at which moment.",
+        "Both notes are quotes from Chazal and the Torah. Let's look at each, and then at how they fit together."
+      ],
+      "parts": [
+        {
+          "heading": "1. The world was created for me",
+          "source": "Mishnah, Sanhedrin 37a",
+          "paragraphs": [
+            "The Mishnah explains why Hashem created humanity from a single person, Adam, rather than many people at once. One reason it gives is so that every person must say: 'The world was created for my sake.'",
+            "This isn't arrogance. It's responsibility. If the world was created for me, then my choices matter enormously. I can't shrug and say someone else will do it. There is a part of the world's purpose that only I can fulfill.",
+            "This pocket is for moments of discouragement, when we feel invisible, unimportant or that our efforts don't count."
+          ]
+        },
+        {
+          "heading": "2. Dust and ashes",
+          "source": "Bereishis 18:27; Chullin 89a",
+          "paragraphs": [
+            "When Avraham Avinu davened for the people of Sedom, he began: 'I am but dust and ashes.' This is the same Avraham who changed the world, who was called 'a prince of G-d' by the people around him.",
+            "The Gemara in Chullin says that because Avraham said 'I am dust and ashes,' his descendants merited the mitzvos of the ashes of the parah adumah and the dust of the sotah. And it says that the world exists in the merit of Moshe and Aharon, who said of themselves, 'V'nachnu mah,' what are we?",
+            "Avraham knew exactly how much he had accomplished. His humility didn't come from not knowing his greatness. It came from knowing where it came from."
+          ]
+        },
+        {
+          "heading": "3. Why Sinai?",
+          "source": "Sotah 5a",
+          "paragraphs": [
+            "The Gemara teaches that a person should learn from the way of his Creator: Hashem passed over all the tall mountains and hills and rested His Presence on Har Sinai, which was low. In the same passage, the Gemara speaks harshly about arrogance, saying that of an arrogant person Hashem says, 'He and I cannot dwell together in the world.'",
+            "Yet Hashem didn't give the Torah in a valley. Sinai was still a mountain. It was elevated, just not proud. That's the balance: stand tall enough to receive the Torah, and low enough to have room for Hashem."
+          ]
+        },
+        {
+          "heading": "4. The humblest man, the greatest leader",
+          "source": "Bamidbar 12:3",
+          "paragraphs": [
+            "The Torah calls Moshe 'very humble, more than any person on the face of the earth.' This is the same Moshe who confronted Pharaoh, led a nation for forty years, went up to Heaven and argued with Hashem on behalf of the people.",
+            "So humility clearly doesn't mean weakness or passivity. Many explain that Moshe knew his greatness perfectly well. But he believed that if anyone else had been given his gifts, they might have done even more with them. His achievements didn't feel like his to boast about. They were a responsibility he had been entrusted with."
+          ]
+        },
+        {
+          "heading": "Bringing it together",
+          "paragraphs": [
+            "When we feel like nothing, we reach for the first pocket: the world was created for me, and I have a role no one else can fill. When we feel proud, impatient with others or entitled, we reach for the second: everything I have comes from Hashem, and I am dust and ashes without Him.",
+            "Avraham, Moshe and Har Sinai all show the same thing. The people Hashem chooses are those who are great enough to carry a mission, and humble enough to know it isn't theirs."
+          ]
+        }
+      ],
+      "takeaway": "Write the two phrases on two small pieces of paper and actually keep them in your pockets this week. Notice which one you need at different moments."
+    },
+    {
+      "id": "deep-chessed",
+      "section": "deep",
+      "title": "A World Built on Kindness",
+      "theme": "Chessed isn't just one mitzvah among many. It's the way Hashem built the world, the way we become like Him, and what carried the Jewish people after the Churban.",
+      "source": "Tehillim 89:3; Sotah 14a; Bava Metzia 86b; Bereishis 24; Avos d'Rabbi Nassan 4",
+      "minutes": 10,
+      "body": [
+        "Dovid HaMelech wrote: 'Olam chesed yibaneh,' the world is built on kindness. It's a verse many people know as a song. But Chazal show us it's also a blueprint, tracing chessed from the creation of the world, through the life of the Avos, to the darkest moment in our history."
+      ],
+      "parts": [
+        {
+          "heading": "1. Walking in Hashem's ways",
+          "source": "Sotah 14a",
+          "paragraphs": [
+            "The Torah commands us to 'walk after Hashem your G-d.' The Gemara asks: how can a person walk after Hashem, who is described as a consuming fire? It answers: follow His attributes.",
+            "Just as Hashem clothed the unclothed, when He made garments for Adam and Chava, so you should clothe those in need. Just as Hashem visited the sick, appearing to Avraham after his bris milah, so you should visit the sick. Just as Hashem comforted mourners, blessing Yitzchak after Avraham's passing, so you should comfort mourners. Just as Hashem buried the dead, burying Moshe, so you should bury the dead.",
+            "Notice that the Torah begins and ends with chessed: clothing Adam and Chava at the start, and burying Moshe at the end. The whole Torah is wrapped in kindness. And the way we come close to Hashem is by acting like Him."
+          ]
+        },
+        {
+          "heading": "2. The tent of Avraham",
+          "source": "Avos d'Rabbi Nassan 7; Bava Metzia 86b",
+          "story": true,
+          "paragraphs": [
+            "Chazal describe Avraham's tent as open on all four sides, so that travelers from any direction would immediately find the entrance.",
+            "On the third day after his bris milah, at age ninety-nine, Avraham was in pain. The Gemara says Hashem brought out the sun with intense heat, so that no travelers would come and Avraham wouldn't be troubled with guests. But Avraham was distressed that no guests came. So Hashem sent three angels in the form of men, and Avraham ran to greet them.",
+            "For Avraham, chessed wasn't a burden to rest from. Being unable to give was what hurt him most."
+          ]
+        },
+        {
+          "heading": "3. The test at the well",
+          "source": "Bereishis 24",
+          "story": true,
+          "paragraphs": [
+            "When Eliezer went to find a wife for Yitzchak, he didn't test for beauty, wealth or family status. He prayed for a sign: the right girl would be the one who, when he asked for a drink, would offer to water his camels too.",
+            "Rivka gave him a drink and then said, 'I will draw water for your camels as well, until they have finished drinking.' Eliezer had ten camels. A thirsty camel can drink a huge amount of water, and Rivka ran back and forth to the well again and again for a stranger.",
+            "The mother of the Jewish people was chosen through an act of kindness that went far beyond what was asked."
+          ]
+        },
+        {
+          "heading": "4. After the Churban",
+          "source": "Avos d'Rabbi Nassan 4; Hoshea 6:6",
+          "story": true,
+          "paragraphs": [
+            "Rabban Yochanan ben Zakkai was once leaving Yerushalayim with his student, Rabbi Yehoshua, and they saw the Beis HaMikdash in ruins. Rabbi Yehoshua cried out: 'Woe to us, that the place where the sins of Israel were atoned for is destroyed!'",
+            "Rabban Yochanan ben Zakkai answered: 'My son, don't be distressed. We have another atonement as powerful as this. What is it? Acts of kindness, as it says, \"For I desire kindness, not sacrifice.\"'",
+            "At the moment that seemed like the end of everything, the Jewish people were handed the key to continuing: when you can't bring a korban, you can still do chessed."
+          ]
+        },
+        {
+          "heading": "Bringing it together",
+          "paragraphs": [
+            "Hashem built the world with chessed and wrapped the Torah in it. Avraham couldn't bear a day without it. Rivka became a mother of the nation through it. And when the Beis HaMikdash was destroyed, it became our korban.",
+            "'Olam chesed yibaneh' isn't only about how the world was built long ago. Every act of kindness builds the world again, a little more."
+          ]
+        }
+      ],
+      "takeaway": "Do one act of chessed today that goes beyond what was asked, the way Rivka watered the camels. Then notice how it feels."
+    },
+    {
+      "id": "deep-owning-time",
+      "section": "deep",
+      "title": "Owning Your Time",
+      "theme": "The first mitzvah we received as a free people was about time. Freedom means owning your days, and the Torah teaches us how to fill them.",
+      "source": "Shemos 12:2 with Sforno; Tehillim 90:12; Bereishis 24:1; Avos 2:10; Shabbos 153a",
+      "minutes": 9,
+      "body": [
+        "Rashi opens his commentary on the Torah by asking why it doesn't begin with the first mitzvah given to the Jewish people, 'This month shall be for you the first of the months.' Of all the mitzvos, why was this one first? The answer reveals something about what it means to be free, and what it means to live a full life."
+      ],
+      "parts": [
+        {
+          "heading": "1. Your months are yours",
+          "source": "Shemos 12:2, Sforno",
+          "paragraphs": [
+            "While still in Egypt, Hashem told Moshe: 'Hachodesh hazeh lachem,' this month shall be for you. The Sforno explains the word 'lachem,' for you: from now on, the months will be yours, to do with as you choose. During the slavery, your days didn't belong to you. They belonged to those who enslaved you.",
+            "A slave can own a few objects. What a slave can't own is time. So the first gift of freedom, even before the Exodus itself, was the gift of time.",
+            "This raises a hard question for us: Do we own our days, or do they own us? Phones, endless work, and habits we didn't choose can enslave us in modern ways."
+          ]
+        },
+        {
+          "heading": "2. Counting our days",
+          "source": "Tehillim 90:12",
+          "paragraphs": [
+            "Moshe Rabbeinu wrote in Tehillim: 'Teach us to number our days, so that we may acquire a heart of wisdom.'",
+            "We number our money carefully. We know our bank balance. But days pass without our noticing, and we rarely think about how few of them we really have. Moshe asks Hashem to teach us to count them, because the person who knows each day is precious lives with wisdom."
+          ]
+        },
+        {
+          "heading": "3. Coming with his days",
+          "source": "Bereishis 24:1",
+          "paragraphs": [
+            "The Torah describes Avraham in his old age as 'ba bayamim,' literally 'coming with his days.' The Zohar explains this as meaning Avraham came with all his days complete. None of them were wasted or empty. Each day was filled with meaning.",
+            "Imagine standing at the end of life and having each day with you, full. Not perfect, but lived."
+          ]
+        },
+        {
+          "heading": "4. One day before",
+          "source": "Avos 2:10; Shabbos 153a",
+          "story": true,
+          "paragraphs": [
+            "Rabbi Eliezer taught: 'Repent one day before your death.' His students asked him: 'Does a person know which day he will die?' He answered: 'All the more reason to repent today, in case he dies tomorrow. In this way, all his days will be in teshuvah.'",
+            "Rabbi Eliezer's teaching isn't meant to be morbid. It's about living with clarity. If any day could be the last chance to fix something, then no day can be wasted, and every day becomes a chance to come closer."
+          ]
+        },
+        {
+          "heading": "Bringing it together",
+          "paragraphs": [
+            "Freedom began with owning time. Wisdom comes from counting our days. Avraham's greatness was days that were full. And Rabbi Eliezer teaches us to live each day as the one that counts.",
+            "Hachodesh hazeh lachem: your time is yours. The question is what you will fill it with."
+          ]
+        }
+      ],
+      "takeaway": "Tonight, look back on today and ask: did I own this day, or did it own me? Choose one block of time tomorrow that you'll fill on purpose."
+    },
+    {
+      "id": "persp-why-not-zusha",
+      "section": "perspective",
+      "title": "Why Weren't You Zusha?",
+      "theme": "You will never be judged for not being someone else. You'll be asked only whether you became yourself.",
+      "source": "Chassidic tradition; Bamidbar 8:3 with Rashi; Sanhedrin 37a",
+      "minutes": 8,
+      "body": [
+        "So much of our unhappiness comes from comparison. Someone is smarter, holier, more successful, more organized. Social media makes it worse: we compare the inside of our lives to the polished outside of everyone else's.",
+        "One of the most famous Chassidic stories offers a complete shift in how to think about this."
+      ],
+      "parts": [
+        {
+          "heading": "The story",
+          "story": true,
+          "paragraphs": [
+            "Reb Zusha of Anipoli was one of the great tzaddikim, known for his humility and his joy despite terrible poverty. As he lay on his deathbed, his students gathered around him and saw that he was crying.",
+            "'Rebbe,' they asked, 'why are you crying? You've lived a life of such holiness. You're like Avraham Avinu in your kindness and like Moshe Rabbeinu in your humility!'",
+            "Reb Zusha answered: 'When I come before the Heavenly Court, they will not ask me, \"Zusha, why weren't you like Avraham?\" or \"Zusha, why weren't you like Moshe?\" They will ask me, \"Zusha, why weren't you Zusha?\" And what will I answer then?'"
+          ]
+        },
+        {
+          "heading": "The freedom in that question",
+          "paragraphs": [
+            "At first the story sounds frightening. But read it again. Reb Zusha is saying you won't be asked why you weren't Moshe. You won't be measured against the greatest person in your class, your family or your community. Nobody expects you to have their talents, their circumstances or their mission.",
+            "The question is only about you: given who you are, with your strengths and your struggles, did you become what you could be?",
+            "That question is much more demanding, because we can't hide behind 'I'm not as talented.' But it's also far more freeing, because the race against everyone else is over. There was never a race. There's only your own path."
+          ]
+        },
+        {
+          "heading": "Aharon didn't change",
+          "source": "Bamidbar 8:3, Rashi",
+          "paragraphs": [
+            "When Aharon was commanded to light the Menorah, the Torah says, 'And Aharon did so.' Rashi explains that this tells Aharon's praise: 'shelo shinah,' he didn't change anything.",
+            "Why would that be praiseworthy? Many explain that Aharon did the same service every single day with the same freshness and excitement as the first time. Others suggest he didn't change himself: he didn't become proud. In either reading, Aharon's greatness was in being consistently, faithfully himself, doing his own avodah without looking around."
+          ]
+        },
+        {
+          "heading": "Your piece of the world",
+          "source": "Sanhedrin 37a",
+          "paragraphs": [
+            "The Mishnah says each person must say, 'The world was created for me.' Put that together with Reb Zusha: there's a piece of the world's purpose that is yours alone. If you spend your life trying to be someone else, that piece remains unfinished, because no one else can do it.",
+            "Comparison isn't just painful. It's a distraction from the one job that only you can do."
+          ]
+        },
+        {
+          "heading": "Changing how you see your life",
+          "paragraphs": [
+            "Next time you catch yourself comparing, ask Reb Zusha's question instead. Not 'Why am I not like them?' but 'Am I being the best version of me today?'",
+            "Someone else's success takes nothing away from your mission. And your struggles may be exactly the materials your mission is made of."
+          ]
+        }
+      ],
+      "takeaway": "Each time you catch yourself comparing today, replace it with Reb Zusha's question: What would the best version of me do right now?"
+    },
+    {
+      "id": "persp-fox-on-har-habayis",
+      "section": "perspective",
+      "title": "Why Rabbi Akiva Laughed",
+      "theme": "The same events can lead to despair or to hope. What changes isn't the facts, but how far ahead we're willing to see.",
+      "source": "Makkos 24b; Michah 3:12; Zechariah 8:4; Bereishis 45:5, 50:20",
+      "minutes": 9,
+      "body": [
+        "Some of the most painful moments in life look like endings. A door closes, a plan falls apart, something we built is destroyed. The Gemara tells a story of four great Sages who witnessed one of the most painful sights in Jewish history, and how one of them saw it completely differently."
+      ],
+      "parts": [
+        {
+          "heading": "The story",
+          "source": "Makkos 24b",
+          "story": true,
+          "paragraphs": [
+            "Rabban Gamliel, Rabbi Elazar ben Azaryah, Rabbi Yehoshua and Rabbi Akiva were going up to Yerushalayim after the destruction of the Beis HaMikdash. When they reached Har HaTzofim and saw the place of the Beis HaMikdash, they tore their clothing in mourning. When they reached Har HaBayis, they saw a fox coming out of the place of the Kodesh HaKodashim.",
+            "The other Sages began to cry. Rabbi Akiva laughed.",
+            "'Why are you laughing?' they asked him. He asked them in return: 'Why are you crying?' They said: 'The place about which it is written that an outsider who comes near shall die, and now foxes walk through it, and we shouldn't cry?'",
+            "Rabbi Akiva explained: 'That is exactly why I am laughing. The navi Uriyah prophesied that \"Tzion will be plowed like a field.\" And the navi Zechariah prophesied that \"old men and old women will yet sit in the streets of Yerushalayim.\" Zechariah's prophecy depended on Uriyah's. As long as Uriyah's prophecy wasn't fulfilled, I feared Zechariah's might not be. Now that I see Uriyah's has been fulfilled exactly, I know Zechariah's will be fulfilled too.'",
+            "The Sages said to him: 'Akiva, you have comforted us. Akiva, you have comforted us.'"
+          ]
+        },
+        {
+          "heading": "Same fox, different eyes",
+          "paragraphs": [
+            "Everyone saw the same fox. Rabbi Akiva didn't deny the pain, and he too had torn his clothing in mourning. But he refused to let the moment be the end of the story. He saw the destruction as a chapter in a story whose ending Hashem had already promised.",
+            "The others saw the fox as proof of how far things had fallen. Rabbi Akiva saw it as proof that Hashem's word comes true, and therefore that the redemption is just as certain."
+          ]
+        },
+        {
+          "heading": "Yosef in the pit",
+          "source": "Bereishis 45:5, 50:20",
+          "paragraphs": [
+            "Yosef lived this lesson personally. Sold by his brothers, falsely accused, forgotten in prison for years. Any one of those moments looked like the end.",
+            "Yet when he finally revealed himself, he told his brothers: 'Don't be distressed that you sold me here, because Hashem sent me ahead of you to save lives.' And later: 'You intended it for bad, but Hashem intended it for good.'",
+            "Yosef didn't pretend the pain didn't happen. He simply saw it as part of something bigger. The pit and the prison were the road to the palace."
+          ]
+        },
+        {
+          "heading": "Changing how you see your life",
+          "paragraphs": [
+            "Think about the 'foxes' in your own life: things that look like proof that everything is falling apart. Rabbi Akiva doesn't ask us to stop crying. He asks us to keep reading, to remember that we're in the middle of the story and not at the end.",
+            "Many of us can look back on something that felt like a disaster at the time, and see now that it led somewhere we needed to be. Rabbi Akiva's gift was being able to see that while still standing in front of the ruins.",
+            "The question isn't whether hard things will happen. It's whether we'll see them as endings or as chapters."
+          ]
+        }
+      ],
+      "takeaway": "Think of something difficult you're facing now. Write one sentence about how it might look as a 'chapter' rather than the end of the story."
+    },
+    {
+      "id": "persp-value-of-a-moment",
+      "section": "perspective",
+      "title": "What a Few Coins Can Buy",
+      "theme": "This world is the only place where we can do mitzvos. Once we see that, ordinary moments become priceless.",
+      "source": "Eruvin 22a; Avos 2:15, 4:17; story of the Vilna Gaon",
+      "minutes": 8,
+      "body": [
+        "We treat time as cheap. We fill it, kill it, waste it, and assume there's always more. The Torah offers a perspective that makes every moment of our lives look completely different."
+      ],
+      "parts": [
+        {
+          "heading": "The Vilna Gaon's tears",
+          "story": true,
+          "paragraphs": [
+            "It is told that as the Vilna Gaon lay on his deathbed, he held his tzitzis in his hand and began to cry. Those around him asked why he was crying.",
+            "He answered: 'How hard it is to leave this world of action. Here, for a few coins, a person can buy a pair of tzitzis and fulfill a mitzvah, and through it merit to stand before the Shechinah. In the next world, even if a person wanted to give everything he had, he could not acquire this.'",
+            "The Gaon was one of the greatest Torah scholars in history. And at the end, what he cried over was a simple mitzvah anyone can do, because he understood its true value."
+          ]
+        },
+        {
+          "heading": "Today to do, tomorrow to receive",
+          "source": "Eruvin 22a",
+          "paragraphs": [
+            "The Gemara reads the verse 'Which I command you today to do them' and explains: today to do them, and tomorrow to receive their reward. This world is for doing, and the next world is for receiving.",
+            "That means that once a person leaves this world, the window for doing closes. All the mitzvos, kindnesses and learning we will ever have must be done here, in the ordinary days we're living now."
+          ]
+        },
+        {
+          "heading": "One hour here",
+          "source": "Avos 4:17",
+          "paragraphs": [
+            "Rabbi Yaakov taught: 'One hour of teshuvah and good deeds in this world is better than all of life in the World to Come. And one hour of calm in the World to Come is better than all of life in this world.'",
+            "Both are true. The next world has a closeness to Hashem that this world can't equal. But this world has something the next world doesn't: the ability to choose, to grow and to give. A single hour here holds possibilities that eternity there cannot offer."
+          ]
+        },
+        {
+          "heading": "The day is short",
+          "source": "Avos 2:15",
+          "paragraphs": [
+            "Rabbi Tarfon said: 'The day is short, the work is great, the workers are lazy, the reward is great, and the Master of the house is pressing.'",
+            "It's a description of every life. Not to make us anxious, but to wake us up to how valuable what we have really is."
+          ]
+        },
+        {
+          "heading": "Changing how you see your life",
+          "paragraphs": [
+            "Try to see the next mitzvah you do, a bracha, a kind word, a few minutes of learning, the way the Gaon saw his tzitzis: as an opportunity worth more than anything money can buy, and available only now.",
+            "When you do, the 'boring' parts of a Jewish day start to look different. Washing hands, saying a bracha, holding the door for someone, these become treasures we're picking up off the ground, while we still can."
+          ]
+        }
+      ],
+      "takeaway": "Before one mitzvah today, pause for three seconds and think: 'This is something I can only do here and now.'"
+    },
+    {
+      "id": "persp-planting-trees",
+      "section": "perspective",
+      "title": "Planting Trees You Won't Sit Under",
+      "theme": "A meaningful life is measured by what we give to those who come after us, and by the connections we build along the way.",
+      "source": "Taanis 23a",
+      "minutes": 9,
+      "body": [
+        "Our culture constantly asks: What's in it for me? How soon will I see results? The Gemara tells a story about a man who slept for seventy years, which turns those questions upside down twice: once about planting, and once about belonging."
+      ],
+      "parts": [
+        {
+          "heading": "The carob tree",
+          "source": "Taanis 23a",
+          "story": true,
+          "paragraphs": [
+            "Choni HaMe'agel was a great tzaddik, famous for his prayers for rain. One day, as he was walking along the road, he saw a man planting a carob tree.",
+            "Choni asked him: 'How many years will it take for this tree to bear fruit?' The man answered: 'Seventy years.' Choni asked: 'Are you sure you will live another seventy years?' The man answered: 'I found carob trees in the world. Just as my ancestors planted them for me, so I am planting for my children.'"
+          ]
+        },
+        {
+          "heading": "Seventy years later",
+          "source": "Taanis 23a",
+          "story": true,
+          "paragraphs": [
+            "Choni sat down to eat, and sleep overcame him. A rock formation grew around him, hiding him from view, and he slept for seventy years.",
+            "When he woke up, he saw a man gathering carobs from that very tree. Choni asked him: 'Are you the one who planted this tree?' The man answered: 'I am his grandson.'",
+            "Choni went to his home and asked: 'Is the son of Choni HaMe'agel alive?' They told him: 'His son is no longer alive, but his grandson is.' He said: 'I am Choni HaMe'agel,' but they didn't believe him.",
+            "He went to the beis midrash and heard the scholars saying: 'Our learning is as clear today as in the days of Choni HaMe'agel. When he would come into the beis midrash, he would answer every difficulty the scholars had.' He said to them: 'I am he.' But they didn't believe him and didn't give him the respect due to him.",
+            "Choni was deeply hurt. He prayed for mercy, and he passed away. Rava said: this is what people mean when they say, 'Either friendship or death.'"
+          ]
+        },
+        {
+          "heading": "The first lesson: plant for others",
+          "paragraphs": [
+            "The man with the carob tree understood something about life that Choni needed to see. We live in a world full of 'carob trees' we didn't plant: the Torah handed down to us, the shuls and yeshivos others built, the values our parents and grandparents gave us, often through great sacrifice.",
+            "A meaningful life doesn't only ask, 'What will I enjoy?' It asks, 'What am I planting that someone else will enjoy?' Some of the most important things we do — raising children, teaching, giving tzedakah, being a good influence — bear fruit long after we can see it."
+          ]
+        },
+        {
+          "heading": "The second lesson: you need people",
+          "paragraphs": [
+            "The end of the story is just as powerful. Choni was still brilliant and still a tzaddik. His Torah was still being quoted with admiration. But he was surrounded by people who didn't know him, and without connection, he felt he couldn't go on living. 'Either friendship or death.'",
+            "Choni, the man who slept through seventy years, teaches us that a life without relationships isn't fully a life. Not because of what others give us, but because we are made to belong, to learn together, to be known."
+          ]
+        },
+        {
+          "heading": "Changing how you see your life",
+          "paragraphs": [
+            "Put both lessons together and you get a different way of measuring a life: not by what I accumulate or how quickly I see results, but by what I plant for others and by the people I'm truly connected to.",
+            "These are exactly the things we tend to put off. They're slow, they don't show quick results, and the busy, urgent things push them aside. But seventy years from now, they're the only things that will still be growing."
+          ]
+        }
+      ],
+      "takeaway": "Plant one 'carob tree' this week, something whose benefit others will enjoy more than you. And reach out to one person you've lost touch with."
     }
   ]
 }

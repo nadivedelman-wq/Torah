@@ -166,3 +166,30 @@ h2 { font-size: 24px; }
   .dvar { padding: 20px; }
   .dvar-body p { font-size: 18px; }
 }
+
+/* Long-form divrei Torah */
+.theme {
+  background: var(--accent-soft); border-radius: 10px; padding: 14px 18px; margin: 0 0 22px;
+  font-family: var(--serif); font-size: 18px; font-style: italic;
+}
+.theme strong {
+  display: block; font-family: var(--sans); font-style: normal; font-size: 12px;
+  text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: 4px;
+}
+.part { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+.part h2 { font-size: 22px; margin-bottom: 4px; }
+.part-source { font-size: 14px; color: var(--muted); margin: 0 0 12px; }
+.part-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); margin: 0 0 4px; }
+.part-story { background: var(--gold-soft); border-top: none; border-radius: 12px; padding: 20px 22px 6px; }
+.part-story .dvar-body p { font-size: 18.5px; }
+
+.deep-card {
+  display: block; text-decoration: none; color: var(--ink);
+  background: linear-gradient(135deg, var(--accent-soft), var(--surface));
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px; margin-bottom: 24px;
+  transition: border-color .15s;
+}
+.deep-card:hover { border-color: var(--accent); }
+.deep-card h2 { font-size: 24px; }
+.deep-card p:not(.eyebrow) { font-family: var(--serif); font-size: 17px; color: var(--muted); margin: 6px 0 14px; }
+.deep-cta { font-weight: 600; color: var(--accent); font-size: 15px; }

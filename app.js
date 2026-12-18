@@ -9,7 +9,8 @@
 
   const app = document.getElementById("app");
   let DATA = null;
-  let ROTATION = [];
+  let ROTATION = [];      // short divrei Torah: the daily pick
+  let DEEP_ROTATION = []; // long-form sections: the daily "Go deeper" pick
 
   /* ---------- Dates ---------- */
 
@@ -48,8 +49,10 @@
   /* ---------- Rotation ----------
      Interleave sections round-robin (in the order the sections are listed),
      so consecutive days cover different topics. Must match send_reminder.py. */
-  function buildRotation(data) {
-    const buckets = data.sections.map((s) => data.divrei.filter((d) => d.section === s.id));
+  function buildRotation(data, long = false) {
+    const buckets = data.sections
+      .filter((s) => !!s.long === long)
+      .map((s) => data.divrei.filter((d) => d.section === s.id));
     const out = [];
     const max = Math.max(...buckets.map((b) => b.length));
     for (let i = 0; i < max; i++) {
@@ -57,10 +60,12 @@
     }
     return out;
   }
-  function todaysDvar() {
-    const n = ROTATION.length;
-    return ROTATION[((dayIndex() % n) + n) % n];
+  function pickForToday(list) {
+    const n = list.length;
+    return list[((dayIndex() % n) + n) % n];
   }
+  const todaysDvar = () => pickForToday(ROTATION);
+  const todaysDeep = () => pickForToday(DEEP_ROTATION);
 
   /* ---------- Progress (saved in this browser) ---------- */
 
@@ -110,7 +115,15 @@
           <a class="chip" href="#/section/${sec.id}">${sec.icon} ${esc(sec.name)}</a>
           <span>⏱ ${dvar.minutes} min</span>
         </div>
+        ${dvar.theme ? `<div class="theme"><strong>The central idea</strong>${esc(dvar.theme)}</div>` : ""}
         <div class="dvar-body">${dvar.body.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+        ${(dvar.parts || []).map((part) => `
+          <section class="part ${part.story ? "part-story" : ""}">
+            <h2>${esc(part.heading)}</h2>
+            ${part.story ? `<p class="part-label">📖 Story</p>` : ""}
+            ${part.source ? `<p class="part-source">${esc(part.source)}</p>` : ""}
+            <div class="dvar-body">${part.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+          </section>`).join("")}
         <div class="takeaway"><strong>Take it with you</strong>${esc(dvar.takeaway)}</div>
         <p class="source">Source: ${esc(dvar.source)}</p>
         <div class="actions">
@@ -130,10 +143,23 @@
       const sec = sectionById(d.section);
       return `<li><a href="#/dvar/${d.id}">
         <span><span class="list-title">${esc(d.title)}</span><br>
-        <span class="list-sub">${sec.icon} ${esc(sec.name)} · ${d.minutes} min</span></span>
+        <span class="list-sub">${sec.icon} ${esc(sec.name)} · ${d.minutes} min${d.parts ? " · long read" : ""}</span></span>
         ${learned[d.id] ? `<span class="check">✓ learned</span>` : ""}
       </a></li>`;
     }).join("")}</ul>`;
+  }
+
+  function deepCardHTML(d) {
+    if (!d) return "";
+    const sec = sectionById(d.section);
+    const learned = loadStore().learned[d.id];
+    return `
+      <a class="deep-card" href="#/dvar/${d.id}">
+        <p class="eyebrow">Go deeper today · ${sec.icon} ${esc(sec.name)} · ${d.minutes} min</p>
+        <h2>${esc(d.title)}</h2>
+        <p>${esc(d.theme || d.body[0])}</p>
+        <span class="deep-cta">${learned ? "✓ Learned · read again" : "Read the full dvar Torah"} →</span>
+      </a>`;
   }
 
   function sectionsGridHTML() {
@@ -144,7 +170,7 @@
         <h3>${esc(s.name)}</h3>
         <div class="heb">${esc(s.hebrew)}</div>
         <p>${esc(s.description)}</p>
-        <div class="count">${n} divrei Torah</div>
+        <div class="count">${n} divrei Torah${s.long ? " · long reads" : ""}</div>
       </a>`;
     }).join("")}</div>`;
   }
@@ -162,6 +188,7 @@
         <div class="stat"><b>${total}</b><span>learned of ${DATA.divrei.length}</span></div>
       </div>
       ${dvarHTML(dvar, { label: "Today's Torah" })}
+      ${deepCardHTML(todaysDeep())}
       <section class="block">
         <h2>Learn more by topic</h2>
         <p class="muted">Pick a section and learn something else anytime.</p>
@@ -221,7 +248,8 @@
       const items = DATA.divrei.filter((d) => {
         if (browseState.section && d.section !== browseState.section) return false;
         if (!q) return true;
-        return [d.title, d.source, d.takeaway, ...d.body, sectionById(d.section).name]
+        const partText = (d.parts || []).flatMap((p) => [p.heading, p.source || "", ...p.paragraphs]);
+        return [d.title, d.source, d.takeaway, d.theme || "", ...d.body, ...partText, sectionById(d.section).name]
           .join(" ").toLowerCase().includes(q);
       });
       document.getElementById("results").innerHTML = listHTML(items);
@@ -296,6 +324,7 @@
     .then((data) => {
       DATA = data;
       ROTATION = buildRotation(data);
+      DEEP_ROTATION = buildRotation(data, true);
       window.addEventListener("hashchange", route);
       route();
     })

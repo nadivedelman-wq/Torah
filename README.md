@@ -40,3 +40,25 @@ Add an object to `divrei` in `data/divrei-torah.json`:
 ```
 
 The daily pick rotates through all divrei Torah, alternating sections so consecutive days cover different topics.
+
+### Long-form divrei Torah (In-Depth, Life Perspectives)
+
+Sections marked `"long": true` hold longer pieces. They aren't part of the short daily pick. Instead, one is featured each day as "Go deeper today" on the home page and in the email. A long piece adds a `theme` and a list of `parts`:
+
+```json
+{
+  "id": "unique-id",
+  "section": "deep",
+  "title": "Title",
+  "theme": "The one central idea that ties every part together.",
+  "source": "All sources used",
+  "minutes": 9,
+  "body": ["Introduction paragraph."],
+  "parts": [
+    { "heading": "1. First source", "source": "Where it's from", "paragraphs": ["..."] },
+    { "heading": "The story", "story": true, "paragraphs": ["..."] },
+    { "heading": "Bringing it together", "paragraphs": ["..."] }
+  ],
+  "takeaway": "One practical thing to do today."
+}
+```
