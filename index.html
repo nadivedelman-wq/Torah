@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Torah</title>
+  <meta name="description" content="A short dvar Torah to learn every day.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#/" class="brand">
+      <span class="brand-mark">📜</span>
+      <span>
+        <span class="brand-title">Daily Torah</span>
+        <span class="brand-sub" id="hebrew-date"></span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#/">Today</a>
+      <a href="#/sections">Sections</a>
+      <a href="#/all">Browse</a>
+      <a href="#/random" class="nav-random">Surprise me</a>
+    </nav>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <p class="loading">Loading…</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>For practical halachic questions, always consult your rav. Customs vary between communities.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

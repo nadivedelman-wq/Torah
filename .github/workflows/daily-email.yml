@@ -1,0 +1,40 @@
+name: Daily Torah reminder email
+
+on:
+  schedule:
+    # GitHub cron runs in UTC. 9:00 AM New York time is 14:00 UTC in winter (EST)
+    # and 13:00 UTC in summer (EDT). Both run; the check below lets only the right one send.
+    - cron: "0 13 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch: {} # "Run workflow" button for sending a test email anytime
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only send for the schedule that matches 9 AM New York time
+        id: gate
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -z "$SCHEDULE" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          offset=$(TZ=America/New_York date +%z)   # -0500 in winter, -0400 in summer
+          if [ "$offset" = "-0500" ]; then want="0 14 * * *"; else want="0 13 * * *"; fi
+          if [ "$SCHEDULE" = "$want" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Send email
+        if: steps.gate.outputs.go == 'true'
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+        run: python scripts/send_reminder.py

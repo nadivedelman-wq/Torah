@@ -1,0 +1,496 @@
+{
+  "sections": [
+    { "id": "practical", "name": "What's Practical", "hebrew": "הלכה למעשה", "icon": "✋", "description": "Everyday halacha you can put into practice today." },
+    { "id": "mussar", "name": "Mussar", "hebrew": "מוסר", "icon": "🪞", "description": "Working on yourself: character, growth and self-awareness." },
+    { "id": "chagim", "name": "Chagim", "hebrew": "חגים ומועדים", "icon": "🕎", "description": "Ideas and inspiration for the Yamim Tovim through the year." },
+    { "id": "parsha", "name": "Parsha", "hebrew": "פרשת השבוע", "icon": "📜", "description": "Insights on the weekly Torah portion." },
+    { "id": "emunah", "name": "Emunah & Bitachon", "hebrew": "אמונה ובטחון", "icon": "🌅", "description": "Faith and trust in Hashem in daily life." },
+    { "id": "tefillah", "name": "Tefillah", "hebrew": "תפילה", "icon": "🙏", "description": "Understanding and deepening our prayers." },
+    { "id": "bein-adam", "name": "Bein Adam L'Chaveiro", "hebrew": "בין אדם לחבירו", "icon": "🤝", "description": "How we treat the people around us." },
+    { "id": "shabbos", "name": "Shabbos", "hebrew": "שבת קודש", "icon": "🕯️", "description": "The beauty, meaning and halachos of Shabbos." },
+    { "id": "avos", "name": "Wisdom of Chazal", "hebrew": "פרקי אבות", "icon": "🌳", "description": "Timeless teachings from Pirkei Avos and the Sages." }
+  ],
+  "divrei": [
+    {
+      "id": "order-of-brachos",
+      "section": "practical",
+      "title": "Which Bracha Comes First?",
+      "source": "Shulchan Aruch, Orach Chaim 211; Mishnah Berurah",
+      "minutes": 3,
+      "body": [
+        "When you have several foods in front of you with different brachos, the brachos have an order of importance. The more specific and significant the bracha, the earlier it comes: Hamotzi, then Mezonos, then Hagafen, then Ha'etz, then Ha'adamah, and finally Shehakol.",
+        "Within the same bracha, a food from the Shivas HaMinim, the seven species Eretz Yisrael is praised for (wheat, barley, grapes, figs, pomegranates, olives and dates), generally comes first. Otherwise, a food you prefer more takes precedence.",
+        "The idea behind the order is respect: we give the first and most honored praise to the gifts that are most significant. Even a simple snack becomes a moment of noticing and ranking Hashem's kindnesses."
+      ],
+      "takeaway": "Next time you have a mixed plate, pause for a moment and say the brachos in order. Customs and details vary, so ask your rav about specific cases."
+    },
+    {
+      "id": "asher-yatzar",
+      "section": "practical",
+      "title": "Asher Yatzar: The Bracha We Rush Through",
+      "source": "Berachos 60b; Shulchan Aruch, Orach Chaim 6–7",
+      "minutes": 3,
+      "body": [
+        "After using the restroom and washing hands, we say Asher Yatzar. The bracha praises Hashem who formed the human body with wisdom, with openings and hollows, and states that if one of them were blocked or opened when it shouldn't be, it would be impossible to survive and stand before Him.",
+        "The hands are washed for cleanliness, but no bracha of Al Netilas Yadayim is said for this washing. The bracha itself is Asher Yatzar.",
+        "Many people only realize how much this bracha means when someone they know, or they themselves, faces a health problem. Saying it slowly, word by word, turns a routine moment into real gratitude for a body that works."
+      ],
+      "takeaway": "Say Asher Yatzar once today from a siddur, slowly, and think about one part of your health you usually take for granted."
+    },
+    {
+      "id": "negel-vasser",
+      "section": "practical",
+      "title": "Starting the Day: Netilas Yadayim in the Morning",
+      "source": "Shulchan Aruch, Orach Chaim 4; Mishnah Berurah 4",
+      "minutes": 3,
+      "body": [
+        "On waking, we wash our hands with a cup: right hand, then left, alternating until each hand has been washed three times. This is often called negel vasser.",
+        "The Rashba explains that every morning we are like a new creation, and we sanctify ourselves to serve Hashem, the way a kohen washed his hands before his service in the Beis HaMikdash. There is also a concern of a spiritual impurity that rests on the hands during sleep, which is why many keep the washing cup near the bed.",
+        "Before we check our phone or start the rush of the day, the first thing we do is declare that this new day belongs to avodas Hashem."
+      ],
+      "takeaway": "Prepare your cup and basin tonight so that the first act of tomorrow is washing, not scrolling. Ask your rav about the details of your custom."
+    },
+    {
+      "id": "washing-for-bread",
+      "section": "practical",
+      "title": "Washing Before Bread",
+      "source": "Shulchan Aruch, Orach Chaim 158–166",
+      "minutes": 3,
+      "body": [
+        "Before eating bread we wash our hands with a cup (a keli). The common practice is to pour twice on the right hand and then twice on the left, making sure the water covers the whole hand up to the wrist. We dry the hands and say Al Netilas Yadayim, usually while drying.",
+        "We should not talk or make an interruption between washing and saying Hamotzi. The washing, the bracha and the bread are one continuous act.",
+        "Chazal instituted this washing because our table is compared to the mizbeach. When we eat with the right intentions, a regular meal becomes an act of holiness."
+      ],
+      "takeaway": "At your next bread meal, keep the silence between washing and Hamotzi, and think of your table as a small mizbeach."
+    },
+    {
+      "id": "cheshbon-hanefesh",
+      "section": "mussar",
+      "title": "Five Minutes of Cheshbon HaNefesh",
+      "source": "Mesillas Yesharim, Chapter 3",
+      "minutes": 3,
+      "body": [
+        "The Ramchal opens his discussion of zehirus (watchfulness) with an image: a person walking through a garden maze. Those walking inside can't see which path leads out, but someone standing on the tower above can see clearly and tell them which roads lead nowhere.",
+        "That tower is cheshbon hanefesh, an honest review of how we spent our day. The Ramchal writes that a person should weigh their actions daily, like a merchant who checks his accounts so his business doesn't fall apart.",
+        "It doesn't need to be dramatic. A few quiet minutes at night asking what went well, what didn't, and what I want to do differently tomorrow is enough to start seeing the maze from above."
+      ],
+      "takeaway": "Tonight, before you sleep, take five minutes and write down one thing you did well and one thing you want to improve tomorrow."
+    },
+    {
+      "id": "speak-gently",
+      "section": "mussar",
+      "title": "Speak Gently to Everyone, Always",
+      "source": "Iggeres HaRamban",
+      "minutes": 3,
+      "body": [
+        "The Ramban wrote a famous letter to his son, which many have the custom to read weekly. He begins: 'Accustom yourself to speak gently to all people, at all times.' This, he says, will save you from anger, which is a terrible trait that leads to sin.",
+        "Once you are free from anger, he continues, the trait of humility will enter your heart, and from humility comes yiras Shamayim, awe of Heaven.",
+        "Notice the order: the Ramban doesn't start with deep feelings. He starts with the tone of our voice. Change how you speak, and over time, it changes who you are."
+      ],
+      "takeaway": "Today, pay attention to your tone with the person you are most likely to be short with. Lower your voice once on purpose."
+    },
+    {
+      "id": "candle-still-burns",
+      "section": "mussar",
+      "title": "As Long as the Candle Burns",
+      "source": "Attributed to Rabbi Yisrael Salanter",
+      "minutes": 2,
+      "body": [
+        "Rabbi Yisrael Salanter, the founder of the Mussar movement, once passed a shoemaker working late at night by the light of a flickering candle. He asked him why he was still working so late. The shoemaker answered: 'As long as the candle is still burning, it is still possible to repair.'",
+        "Rabbi Yisrael took this as a lesson for life. As long as the candle of the soul still burns, as long as a person is alive, it is never too late to fix what's broken, to do teshuvah, and to grow.",
+        "We sometimes feel it's too late to change a habit, mend a relationship or start learning. The shoemaker's answer says otherwise."
+      ],
+      "takeaway": "Think of one thing you assumed was 'too late' to fix. Take one small step toward repairing it today."
+    },
+    {
+      "id": "leah-hodaah",
+      "section": "mussar",
+      "title": "The First Person Who Said Thank You",
+      "source": "Bereishis 29:35; Berachos 7b",
+      "minutes": 3,
+      "body": [
+        "When Leah had her fourth son, she named him Yehudah and said, 'This time I will thank Hashem.' The Gemara says that from the day Hashem created the world, no one had thanked Him until Leah came and thanked Him.",
+        "Surely people before Leah had expressed gratitude? One explanation is that Leah understood she had received more than her share. With four sons out of the twelve tribes, she felt she had been given a gift beyond what she was owed, and real hakaras hatov comes from that feeling.",
+        "The word Yehudi, a Jew, comes from Yehudah. To be a Jew is to be someone who says thank you, starting each day with Modeh Ani."
+      ],
+      "takeaway": "Thank someone today for something they do all the time that you have never thanked them for."
+    },
+    {
+      "id": "chanukah-eight-days",
+      "section": "chagim",
+      "title": "Chanukah: Why Eight Days?",
+      "source": "Shabbos 21b; Beis Yosef, Orach Chaim 670",
+      "minutes": 3,
+      "body": [
+        "The Beis Yosef asks a famous question: the Chashmona'im found one jar of oil, enough for one day, and it burned for eight. If the first day's burning was natural, the miracle was only seven days. Why do we celebrate eight?",
+        "Hundreds of answers have been given. One is that the first day celebrates the miracle of the military victory. Another is that they divided the oil into eight portions, so each night's small amount miraculously lasted the whole night. A third is that the first day celebrates the very fact that oil burns at all, which is no less a gift from Hashem than the miracle.",
+        "That last answer teaches that 'nature' is just a miracle we've gotten used to. Chanukah trains our eyes to see Hashem in both."
+      ],
+      "takeaway": "Pick one 'ordinary' thing today, like sunlight, water or your breath, and look at it as the miracle it is."
+    },
+    {
+      "id": "pesach-every-generation",
+      "section": "chagim",
+      "title": "Pesach: As If You Left Egypt",
+      "source": "Pesachim 116b; Haggadah",
+      "minutes": 3,
+      "body": [
+        "'In every generation a person must see himself as if he personally left Egypt.' This line from the Haggadah, quoted from the Gemara, asks for more than remembering history.",
+        "The Hebrew word for Egypt, Mitzrayim, is connected to meitzarim, narrow straits and limitations. Each of us has our own Mitzrayim: habits, fears or circumstances that hold us back from becoming who we could be.",
+        "On Pesach we don't just tell a story of the past. We experience the possibility of leaving our own narrow places, with Hashem's help, every year again."
+      ],
+      "takeaway": "Name one 'Mitzrayim' in your life right now, something that limits you, and think of one step out of it."
+    },
+    {
+      "id": "shofar-wake-up",
+      "section": "chagim",
+      "title": "Rosh Hashanah: Wake Up, Sleepers",
+      "source": "Rambam, Hilchos Teshuvah 3:4",
+      "minutes": 3,
+      "body": [
+        "The Rambam writes that although blowing shofar is a decree of the Torah, it carries a hint: 'Awake, sleepers, from your sleep! Slumberers, arise from your slumber! Search your deeds, return in teshuvah, and remember your Creator.'",
+        "He describes people who 'forget the truth in the vanities of time, and spend their whole year in emptiness that does not help or save.' That kind of sleep can happen with our eyes wide open.",
+        "The shofar has no words. It is a raw cry that cuts through routine. It asks one question: are you awake to your life, or just going through it?"
+      ],
+      "takeaway": "Ask yourself honestly: where in my life am I on autopilot? What would 'waking up' there look like?"
+    },
+    {
+      "id": "sukkah-temporary",
+      "section": "chagim",
+      "title": "Sukkos: Leave Your Permanent Home",
+      "source": "Sukkah 2a; Vayikra 23:42–43",
+      "minutes": 3,
+      "body": [
+        "The Gemara describes the mitzvah of sukkah as 'Go out of your permanent dwelling and sit in a temporary dwelling.' Right after the High Holidays, at harvest time, when people feel most secure, we leave our sturdy homes for a hut with a roof of branches.",
+        "The sukkah reminds us that our real protection never came from walls and roofs. Just as Hashem surrounded our ancestors in the desert, He surrounds us now.",
+        "It's also a lesson in perspective: the material things that feel permanent are temporary, and the things that feel fragile, like faith, family and mitzvos, are what really last."
+      ],
+      "takeaway": "Which 'walls' do you rely on most for security? Spend a moment today recognizing Who is really protecting you."
+    },
+    {
+      "id": "purim-hidden",
+      "section": "chagim",
+      "title": "Purim: Finding the Hidden Name",
+      "source": "Chullin 139b; Devarim 31:18",
+      "minutes": 3,
+      "body": [
+        "Hashem's name doesn't appear even once in Megillas Esther. The Gemara asks where Esther is hinted at in the Torah and answers with the verse 'V'anochi haster astir panai,' 'I will surely hide My face.' The name Esther shares a root with hester, hiddenness.",
+        "The Purim story looks like a chain of coincidences: a queen gets removed, a Jewish girl gets chosen, a king can't sleep, a plot is overheard. Only at the end do we see the hand that arranged every piece.",
+        "Most of our lives look like the Megillah: no splitting seas, just events. Purim teaches us to read our own stories and find the Author hidden in them."
+      ],
+      "takeaway": "Think back on a time something that seemed random turned out to be exactly what you needed. That was your own Megillah."
+    },
+    {
+      "id": "tu-bshvat-tree",
+      "section": "chagim",
+      "title": "Tu B'Shvat: A Person Is Like a Tree",
+      "source": "Devarim 20:19; Taanis 5b–6a",
+      "minutes": 3,
+      "body": [
+        "The Torah says 'ki ha'adam etz hasadeh,' a person is like a tree of the field. Like a tree, we need strong roots, we grow slowly, and our worth shows in the fruit we produce.",
+        "The Gemara tells of a traveler who rested under a tree that gave him fruit, shade and water. As he left he said: 'Tree, how shall I bless you? Your fruit is sweet, your shade is pleasant and a stream flows beneath you. May it be His will that all the saplings planted from you be like you.'",
+        "The greatest blessing for someone who already has much is that their goodness continues in the people they influence: children, students and friends."
+      ],
+      "takeaway": "What 'fruit' are you producing for others? Think of one person whose growth you can nurture this week."
+    },
+    {
+      "id": "ayeka",
+      "section": "parsha",
+      "title": "Bereishis: Where Are You?",
+      "source": "Bereishis 3:9",
+      "minutes": 3,
+      "body": [
+        "After Adam ate from the Eitz HaDaas, Hashem called to him: 'Ayeka?' — 'Where are you?' Of course Hashem knew where Adam was. The question was for Adam's sake.",
+        "A well-known teaching of the Baal HaTanya explains that this question is addressed to every person in every generation: Where are you in your world? You have been given a certain number of days and years. What have you accomplished with them?",
+        "It isn't an accusation. It is an invitation to stop hiding behind busyness and take an honest look at where we stand, so we can decide where we want to go."
+      ],
+      "takeaway": "Answer Hashem's question for yourself in one sentence: Where am I right now in my life?"
+    },
+    {
+      "id": "lech-lecha",
+      "section": "parsha",
+      "title": "Lech Lecha: Go to Yourself",
+      "source": "Bereishis 12:1",
+      "minutes": 3,
+      "body": [
+        "Hashem tells Avraham: 'Lech lecha,' usually translated as 'Go for yourself,' leave your land, your birthplace and your father's house. Many commentators read the words literally: 'Go to yourself.'",
+        "Each thing Avraham was told to leave is a layer of influence: his country's culture, his hometown's habits, and his family's expectations. Only by leaving them could he discover who he was really meant to be.",
+        "We aren't asked to move countries, but we are asked to examine which of our values are truly ours and which we picked up without thinking. Every step closer to Hashem is a step closer to our true selves."
+      ],
+      "takeaway": "Identify one habit or assumption you absorbed from your surroundings that doesn't reflect who you want to be."
+    },
+    {
+      "id": "vayigash-ani-yosef",
+      "section": "parsha",
+      "title": "Vayigash: 'I Am Yosef'",
+      "source": "Bereishis 45:3; Bereishis Rabbah 93:10",
+      "minutes": 3,
+      "body": [
+        "After twenty-two years, Yosef reveals himself: 'I am Yosef. Is my father still alive?' And his brothers could not answer him, because they were shocked before him.",
+        "The Midrash comments: 'Woe to us from the Day of Judgment, woe to us from the Day of Rebuke!' Yosef said just two words, 'I am Yosef,' and everything became clear. The brothers suddenly understood all the events of the past years in a new light.",
+        "One day, the Midrash says, Hashem will say 'I am Hashem,' and all of history, and all of our lives, will become clear in the same way."
+      ],
+      "takeaway": "When something in your life doesn't make sense, remember that the 'I am Yosef' moment may still be ahead."
+    },
+    {
+      "id": "burning-bush",
+      "section": "parsha",
+      "title": "Shemos: Moshe Turned Aside",
+      "source": "Shemos 3:2–4",
+      "minutes": 3,
+      "body": [
+        "Moshe sees a bush burning without being consumed. He says, 'Let me turn aside and see this great sight.' And the Torah says: 'Hashem saw that he turned aside to see, and Hashem called to him from the bush.'",
+        "Hashem only called once Moshe turned aside. Others may have walked past the same bush. What made Moshe the leader of Klal Yisrael was that he stopped, paid attention and cared enough to look.",
+        "Messages from Hashem often come in small ways. The question is whether we slow down enough to notice them."
+      ],
+      "takeaway": "Today, 'turn aside' once: stop and really pay attention to something or someone you would usually walk past."
+    },
+    {
+      "id": "gam-zu-ltovah",
+      "section": "emunah",
+      "title": "Everything Hashem Does Is for the Good",
+      "source": "Berachos 60b; Taanis 21a",
+      "minutes": 3,
+      "body": [
+        "Rabbi Akiva was traveling and arrived at a town where no one would give him lodging. He said, 'Everything Hashem does is for the good,' and slept in a field. He had a donkey, a rooster and a candle. The wind blew out the candle, a cat ate the rooster and a lion ate the donkey. Each time, he said: 'Everything Hashem does is for the good.'",
+        "That night, an army came and captured the town. Rabbi Akiva said: 'Didn't I tell you? If the candle had been lit, or the donkey brayed, or the rooster crowed, the army would have found me.'",
+        "We don't always get to see the ending the way Rabbi Akiva did that night. Emunah means trusting the good even before we see it."
+      ],
+      "takeaway": "When something goes 'wrong' today, practice saying 'Gam zu l'tovah' before reacting."
+    },
+    {
+      "id": "manna-daily",
+      "section": "emunah",
+      "title": "The Mann: Bread One Day at a Time",
+      "source": "Shemos 16; Yoma 76a",
+      "minutes": 3,
+      "body": [
+        "In the desert, the mann fell each morning, enough for that day only. Leftovers spoiled overnight, except on Erev Shabbos, when a double portion fell.",
+        "The Gemara asks why it didn't fall once a year. It answers with a parable: a king who gave his son his allowance once a year saw him only once a year, so he started giving it daily, and the son came every day. Because the mann fell daily, every family looked up to Heaven each day, aware that their food depended on Hashem.",
+        "Our livelihood may come as a paycheck, but the lesson is the same: each day's sustenance is a fresh gift, and worrying about tomorrow's mann doesn't help today."
+      ],
+      "takeaway": "When you're worried about the future, focus on today's 'mann' and thank Hashem for what you have right now."
+    },
+    {
+      "id": "shaar-habitachon",
+      "section": "emunah",
+      "title": "The Peace of Bitachon",
+      "source": "Chovos HaLevavos, Shaar HaBitachon",
+      "minutes": 3,
+      "body": [
+        "Rabbeinu Bachya ibn Paquda opens the Gate of Trust by listing its benefits. The greatest is menuchas hanefesh, peace of mind. A person who trusts Hashem doesn't eat himself up with worry over what he can't control.",
+        "Bitachon doesn't mean doing nothing. The Chovos HaLevavos says a person should still put in reasonable effort for his livelihood. But he does so knowing that the effort is his obligation, while the results are in Hashem's hands.",
+        "Do your part, then let go. That's the formula for peace."
+      ],
+      "takeaway": "Make a list of what you can and can't control in a situation that worries you. Act on the first list, and give the second to Hashem."
+    },
+    {
+      "id": "kavanah-avos",
+      "section": "tefillah",
+      "title": "The Bracha You Must Mean",
+      "source": "Shulchan Aruch, Orach Chaim 101:1",
+      "minutes": 3,
+      "body": [
+        "Ideally, we should have kavanah, focused intention, for every bracha of Shemoneh Esrei. But the Shulchan Aruch says that if one can't, one should at least have kavanah for the first bracha, Avos.",
+        "The first bracha is the foundation: we stand before the G-d of Avraham, Yitzchak and Yaakov, great and awesome, who remembers the kindness of our forefathers. Understanding Who we are talking to shapes the rest of the conversation.",
+        "If Shemoneh Esrei feels overwhelming, start small. Master the meaning of just the first bracha, and say it slowly every time."
+      ],
+      "takeaway": "At your next Shemoneh Esrei, say the first bracha slowly, thinking about the meaning of each word."
+    },
+    {
+      "id": "chanas-prayer",
+      "section": "tefillah",
+      "title": "Learning to Pray from Chana",
+      "source": "Shmuel I 1:13; Berachos 31a",
+      "minutes": 3,
+      "body": [
+        "Chana came to the Mishkan, heartbroken over having no children, and poured out her heart. 'Only her lips moved, and her voice was not heard.'",
+        "The Gemara learns many halachos of Shemoneh Esrei from her: one must direct the heart ('she spoke on her heart'), clearly say the words with the lips ('only her lips moved'), and say them quietly ('her voice was not heard').",
+        "Our laws of prayer come from a real woman crying to Hashem in pain. Tefillah isn't a formula. It's a conversation from the heart, and Chana's prayer was answered with Shmuel HaNavi."
+      ],
+      "takeaway": "Add a short personal request in your own words during Shemoneh Esrei today (the bracha of Shema Koleinu is a good place)."
+    },
+    {
+      "id": "mincha",
+      "section": "tefillah",
+      "title": "The Power of Mincha",
+      "source": "Berachos 6b, 26b",
+      "minutes": 3,
+      "body": [
+        "The Gemara teaches that the Avos instituted the three daily prayers: Avraham Shacharis, Yitzchak Mincha and Yaakov Maariv. It also says: 'A person should always be careful with the Mincha prayer, because Eliyahu was answered only at Mincha.'",
+        "Why is Mincha so special? Shacharis comes before the day starts and Maariv after it ends. Mincha falls in the middle of the day, in the middle of work, errands and obligations. Stopping everything to stand before Hashem then shows that He is part of our day, not just its bookends.",
+        "Davening Mincha can be the hardest of the three, which is exactly what makes it so valuable."
+      ],
+      "takeaway": "Set a reminder on your phone for Mincha today and treat it as an appointment that can't be moved."
+    },
+    {
+      "id": "modeh-ani",
+      "section": "tefillah",
+      "title": "Modeh Ani: The First Words of the Day",
+      "source": "Seder HaYom; Mishnah Berurah 1:8",
+      "minutes": 2,
+      "body": [
+        "Before we even get out of bed, we say: 'I thank You, living and eternal King, for You have returned my soul to me with compassion. Great is Your faithfulness.'",
+        "The prayer doesn't use Hashem's name, which is why we may say it even before washing our hands. Gratitude comes before anything else, even before we're fully ready.",
+        "The last words, 'Rabbah emunasecha,' great is Your faithfulness, are striking. Hashem trusted us with another day, though we may not have earned it. Every morning is a vote of confidence."
+      ],
+      "takeaway": "Tomorrow morning, say Modeh Ani slowly, and think about one thing you want to do with the new day you've been given."
+    },
+    {
+      "id": "hillel-one-foot",
+      "section": "bein-adam",
+      "title": "The Whole Torah on One Foot",
+      "source": "Shabbos 31a",
+      "minutes": 2,
+      "body": [
+        "A non-Jew came to Hillel and said he would convert if Hillel could teach him the entire Torah while he stood on one foot. Hillel answered: 'What is hateful to you, do not do to your friend. That is the whole Torah. The rest is explanation. Go and learn.'",
+        "Hillel didn't mean the rest is unimportant. He meant that sensitivity to others is the foundation that everything else builds on. And he ended with 'Go and learn,' because understanding that principle fully takes a lifetime.",
+        "Notice that Hillel himself showed patience with a challenging question, living what he taught."
+      ],
+      "takeaway": "Before you respond to someone today, ask yourself: would I want to be spoken to this way?"
+    },
+    {
+      "id": "dan-lkaf-zechus",
+      "section": "bein-adam",
+      "title": "Judging Favorably",
+      "source": "Pirkei Avos 1:6; Shabbos 127b",
+      "minutes": 4,
+      "body": [
+        "The Gemara tells of a man who worked for an employer for three years. On Erev Yom Kippur he asked for his wages to go home to his family. The employer said he had no money. 'Then give me produce.' 'I have none.' 'Land?' 'None.' 'Animals?' 'None.' 'Pillows and blankets?' 'None.' The worker went home empty-handed.",
+        "After Yom Kippur, the employer came with his wages and three donkeys loaded with gifts. He asked: 'When I said I had nothing, what did you think?' The worker gave a favorable explanation for each answer. Finally he said: 'I thought perhaps you had vowed all your possessions to the Beis HaMikdash.' The employer said: 'That's exactly what happened! Just as you judged me favorably, may Hashem judge you favorably.'",
+        "Most of the time, we don't know the whole story. Giving people the benefit of the doubt is not naive. It's simply honest about how little we see."
+      ],
+      "takeaway": "When someone annoys you today, think of at least one reasonable explanation for their behavior."
+    },
+    {
+      "id": "embarrassing-others",
+      "section": "bein-adam",
+      "title": "Never Embarrass Another Person",
+      "source": "Berachos 43b; Sotah 10b; Bava Metzia 58b",
+      "minutes": 3,
+      "body": [
+        "Chazal say: 'It is better for a person to throw himself into a fiery furnace than to embarrass his friend in public.' They learn it from Tamar, who was being taken to be executed and still didn't publicly name Yehudah. She hinted, giving him the chance to admit it himself.",
+        "The Gemara in Bava Metzia compares embarrassing someone to shedding blood: you can see the red leave their face and the white take its place.",
+        "Today, a careless message in a group chat or a joke at someone's expense can embarrass in front of hundreds. Tamar's example asks us to protect other people's dignity, even when we feel we're right."
+      ],
+      "takeaway": "Before you send a message or make a joke about someone, ask: could this embarrass them?"
+    },
+    {
+      "id": "lashon-hara",
+      "section": "bein-adam",
+      "title": "Even If It's True",
+      "source": "Chofetz Chaim; Vayikra 19:16",
+      "minutes": 3,
+      "body": [
+        "Many people think lashon hara means spreading lies. But lies are a separate sin, motzi shem ra. Lashon hara is saying something negative about another person even if it is completely true.",
+        "The Chofetz Chaim, Rabbi Yisrael Meir Kagan, dedicated much of his life to teaching these laws. There are times when sharing negative information is necessary and permitted, for example to protect someone from harm, but there are specific conditions, and it's worth learning them.",
+        "Our words build or destroy. Guarding our speech is one of the most practical ways to bring more peace into our homes and communities."
+      ],
+      "takeaway": "Try to go one full conversation today without saying anything negative about anyone who isn't there."
+    },
+    {
+      "id": "zachor-shamor",
+      "section": "shabbos",
+      "title": "Zachor and Shamor in One Word",
+      "source": "Shevuos 20b; Lecha Dodi",
+      "minutes": 3,
+      "body": [
+        "In the first Luchos the Torah says 'Zachor,' remember Shabbos. In the second, 'Shamor,' guard Shabbos. The Gemara says both words were said by Hashem in a single utterance, something a human mouth cannot do. We sing it in Lecha Dodi: 'Shamor v'zachor b'dibur echad.'",
+        "Shamor is the side of guarding: refraining from melachah. Zachor is the side of remembering: Kiddush, honoring and enjoying Shabbos. They're two halves of one whole.",
+        "A Shabbos made only of rules can feel restrictive, and a Shabbos made only of good food and rest loses its holiness. Shabbos is at its best when both come together."
+      ],
+      "takeaway": "This Shabbos, add one thing on the 'Zachor' side, like a special song, food or discussion, that makes it feel different from the week."
+    },
+    {
+      "id": "lechem-mishneh",
+      "section": "shabbos",
+      "title": "Why Two Challos?",
+      "source": "Shemos 16:22; Shabbos 117b",
+      "minutes": 2,
+      "body": [
+        "At each Shabbos meal we make Hamotzi on two whole loaves, lechem mishneh. The Gemara learns this from the mann, which fell in a double portion on Erev Shabbos.",
+        "The double mann was a test of faith: on Friday they collected twice as much, and on Shabbos nothing fell, yet they had enough. The two challos remind us that keeping Shabbos never makes a person lose out. Hashem provides the extra.",
+        "Many also have the custom of covering the challos during Kiddush, recalling the dew that covered the mann above and below."
+      ],
+      "takeaway": "When you hold the two challos this Shabbos, think about how Hashem provides for you, even when you stop working."
+    },
+    {
+      "id": "shabbos-candles-peace",
+      "section": "shabbos",
+      "title": "Shabbos Candles and Shalom Bayis",
+      "source": "Shabbos 23b; Rambam, Hilchos Chanukah 4:14",
+      "minutes": 3,
+      "body": [
+        "The Gemara says that if a person can afford only one candle and must choose between a Shabbos candle and a Chanukah candle, the Shabbos candle comes first, because it brings shalom bayis, peace in the home.",
+        "The Rambam adds that peace is so great that the entire Torah was given to bring peace to the world. The Shabbos lights originally made sure no one would stumble in a dark house. They create a home where people can see one another.",
+        "The candles are lit before Shabbos begins, reminding us that a peaceful home doesn't happen by itself. Someone has to light it."
+      ],
+      "takeaway": "Do one thing today to bring more peace to your home: a compliment, an apology or helping without being asked."
+    },
+    {
+      "id": "oneg-shabbos",
+      "section": "shabbos",
+      "title": "Call Shabbos a Delight",
+      "source": "Yeshayahu 58:13–14; Shabbos 118a–b",
+      "minutes": 3,
+      "body": [
+        "The navi says: 'If you call Shabbos a delight... then you will delight in Hashem.' Enjoying Shabbos is itself a mitzvah, oneg Shabbos.",
+        "The Gemara says that anyone who delights in Shabbos is given a portion without limits. It mentions that even a small dish prepared in honor of Shabbos counts as oneg.",
+        "Enjoying good food, rest, family time and Torah on Shabbos is not a break from avodas Hashem. On Shabbos, it is avodas Hashem."
+      ],
+      "takeaway": "Plan one specific thing you'll enjoy this Shabbos and have in mind that you're doing it l'kavod Shabbos."
+    },
+    {
+      "id": "im-ein-ani-li",
+      "section": "avos",
+      "title": "If Not Now, When?",
+      "source": "Pirkei Avos 1:14",
+      "minutes": 3,
+      "body": [
+        "Hillel used to say: 'If I am not for myself, who will be for me? And if I am only for myself, what am I? And if not now, when?'",
+        "Three short lines, three lessons. No one can grow for you. Your spiritual growth is your responsibility. But a life focused only on yourself is empty. And the moment to start is now, because 'later' has a way of never arriving.",
+        "Hillel's balance is striking: take responsibility for yourself, care about others, and don't wait."
+      ],
+      "takeaway": "Pick one good thing you've been postponing and do the first step today. If not now, when?"
+    },
+    {
+      "id": "lo-alecha",
+      "section": "avos",
+      "title": "You Don't Have to Finish",
+      "source": "Pirkei Avos 2:16",
+      "minutes": 2,
+      "body": [
+        "Rabbi Tarfon said: 'It is not your responsibility to finish the work, but you are not free to stop doing it.'",
+        "Torah is endless and so is the work of improving ourselves. If we measured ourselves by whether we finished, we would always fail. Rabbi Tarfon frees us from that pressure.",
+        "At the same time, he doesn't let us off the hook. Our job is to keep showing up, keep learning and keep growing, one day at a time. Which is exactly what a few minutes of daily learning is about."
+      ],
+      "takeaway": "Let go of guilt over everything you haven't done. Focus on today's small piece, and celebrate it."
+    },
+    {
+      "id": "eizehu-chacham",
+      "section": "avos",
+      "title": "Who Is Wise? Who Is Rich?",
+      "source": "Pirkei Avos 4:1",
+      "minutes": 3,
+      "body": [
+        "Ben Zoma said: 'Who is wise? One who learns from every person. Who is strong? One who conquers his inclination. Who is rich? One who is happy with his portion. Who is honored? One who honors others.'",
+        "Every answer surprises us. The world measures wisdom by knowledge, strength by power, wealth by money and honor by fame. Ben Zoma moves each of them inside, into qualities we can control.",
+        "That means anyone, starting today, can be wise, strong, rich and honored."
+      ],
+      "takeaway": "Choose one of Ben Zoma's four today. For example, learn one thing from someone you wouldn't expect to learn from."
+    },
+    {
+      "id": "asei-lecha-rav",
+      "section": "avos",
+      "title": "Make Yourself a Teacher, Acquire a Friend",
+      "source": "Pirkei Avos 1:6",
+      "minutes": 3,
+      "body": [
+        "Yehoshua ben Perachyah said: 'Make for yourself a rav, acquire for yourself a friend, and judge every person favorably.'",
+        "The Mishnah says to make a rav, and to acquire a friend. Commentators note that acquiring implies cost. A true friend, one who will learn with you, tell you the truth and help you grow, is worth investing time, effort and even money in.",
+        "No one grows alone. A teacher to guide us and a friend to grow with are two of the greatest gifts a person can have."
+      ],
+      "takeaway": "Reach out today to someone you could learn with, even ten minutes a week, or thank your rav or a teacher who has guided you."
+    }
+  ]
+}
