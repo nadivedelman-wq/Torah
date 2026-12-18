@@ -62,3 +62,7 @@ Sections marked `"long": true` hold longer pieces. They aren't part of the short
   "takeaway": "One practical thing to do today."
 }
 ```
+
+### Weekly parsha
+
+`data/parsha/<sefer>.json` holds a summary and three mussar divrei Torah for each of the 54 parshiyos. `data/parsha-schedule.json` lists the Diaspora parsha for every Shabbos through 2036, so the site and the email show the coming Shabbos's parsha and switch automatically every Sunday (New York time). To extend the calendar later, run `pip install pyluach` and `python3 scripts/make_parsha_schedule.py`.

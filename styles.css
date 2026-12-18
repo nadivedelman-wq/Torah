@@ -193,3 +193,10 @@ h2 { font-size: 24px; }
 .deep-card h2 { font-size: 24px; }
 .deep-card p:not(.eyebrow) { font-family: var(--serif); font-size: 17px; color: var(--muted); margin: 6px 0 14px; }
 .deep-cta { font-weight: 600; color: var(--accent); font-size: 15px; }
+
+/* Weekly parsha */
+.heb-inline { font-size: .7em; color: var(--gold); font-weight: 400; margin-left: 6px; }
+.parsha-card { background: linear-gradient(135deg, var(--gold-soft), var(--surface)); }
+.dvar h2 { font-size: 24px; }
+.book-head { font-size: 18px; margin: 20px 0 8px; }
+a.filter { text-decoration: none; }
